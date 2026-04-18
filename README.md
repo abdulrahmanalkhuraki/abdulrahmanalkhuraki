@@ -61,9 +61,6 @@ They include applications built with C#, Windows Forms, and SQL Server.
 * Continuous learning and improving my development skills
 
 ---
-
-## 📫 Connect With Me
-
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/abdulrahman-al-khuraki)
